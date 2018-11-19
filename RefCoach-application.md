@@ -26,3 +26,9 @@ The application wants to be simple to use without manual. A referee coach can ea
 Simply write an email to chassande@gmail.com (English or French).
 The author will try to take in account your suggestions in next version (1 per month).
 
+## Is it free ?
+Yes, the application is free to use and the source code is open source under LGPL licence. 
+Noboby is allowed to sale the application or service over the application.
+
+## About the author
+Sebastien is referee coach in Europe since several years and involved in Touch since 2001.
