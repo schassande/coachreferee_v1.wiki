@@ -1,5 +1,3 @@
-# RefCoach Application
-
 ## Purpose of the application
 The application is mainly a tool to take notes when you are coaching referees. It permits to navigate over the coaching done and the referees. 
 
