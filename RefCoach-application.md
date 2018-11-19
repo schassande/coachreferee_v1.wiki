@@ -31,4 +31,4 @@ Yes, the application is free to use and the source code is open source under LGP
 Noboby is allowed to sale the application or service over the application.
 
 ## About the author
-Sebastien is referee coach in Europe since several years and involved in Touch since 2001.
+Sebastien is involved in Touch since 2001, in referee since 2007. He is referee coach and referee presenter. He is retired from field since the Touch World Cup 2015.
